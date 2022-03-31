@@ -1,0 +1,4 @@
+
+If you have exclusive insight on how to educate people about money, you can become a contributor at PayDay Say today! Just visit our website, find the “Become a contributor” page and submit your article there. The articles should be at least 1000 words and contain valuable tips and advice on money matters. You can see the topics that the website deals with online. There are loans, lenders, mortgage, investment, saving, earning extra money and other money issues covered like [https://paydaysay.com/installment-loans.php](https://paydaysay.com/installment-loans.php). Send us a bio, a photo, and the article today and help out millions of people. Plus, you can promote your own profile with our help
+
+![](https://paydaysay.com/img/Icon%20for%20export.png)
